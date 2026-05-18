@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Salary Amendment</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --primary-blue:#0d7cf2;
+    --secondary-blue:#38b6ff;
+    --deep-blue:#005fd1;
+    --neutral-gray:#6b6b6b;
+
+    --icon-gap:5px;
+    --stroke-size:11px;
+    --corner-radius:12px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f4f4f4;
+    font-family:Georgia, serif;
+    padding:20px;
+}
+
+/* MAIN WRAPPER */
+
+.wrapper{
+    width:720px;
+    margin:auto;
+    background:#ffffff;
+    border:1px solid #d9d9d9;
+    padding:40px 45px 50px 45px;
+}
+
+/* CUSTOM LOGO */
+
+.logo-wrapper{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:50px;
+}
+
+/* ICON */
+
+.icon-grid{
+    width:60px;
+    height:60px;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:1fr 1fr;
+
+    gap:var(--icon-gap);
+
+    flex-shrink:0;
+}
+
+.quad{
+    border:var(--stroke-size) solid var(--primary-blue);
+}
+
+/* TOP LEFT */
+
+.tl{
+    border-right:0;
+
+    border-top-left-radius:var(--corner-radius);
+    border-bottom-left-radius:var(--corner-radius);
+
+    border-color:var(--secondary-blue);
+}
+
+/* TOP RIGHT */
+
+.tr{
+    border-left:0;
+    border-bottom:0;
+
+    border-top-right-radius:var(--corner-radius);
+
+    border-color:var(--secondary-blue);
+}
+
+/* BOTTOM LEFT */
+
+.bl{
+    border-right:0;
+    border-top:0;
+
+    border-bottom-left-radius:var(--corner-radius);
+
+    border-color:var(--deep-blue);
+}
+
+/* BOTTOM RIGHT */
+
+.br{
+    border-left:0;
+
+    border-top-right-radius:var(--corner-radius);
+    border-bottom-right-radius:var(--corner-radius);
+
+    border-color:var(--primary-blue);
+}
+
+/* LOGO TEXT */
+
+.text-group{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.main-text{
+    font-family:'Michroma', sans-serif;
+    font-size:52px;
+    font-weight:700;
+    line-height:0.92;
+    letter-spacing:-2px;
+    color:var(--primary-blue);
+}
+
+.sub-text{
+    margin-top:7px;
+    font-family:'Inter', sans-serif;
+    font-size:11px;
+    font-weight:500;
+    text-transform:uppercase;
+    letter-spacing:5px;
+    color:var(--neutral-gray);
+}
+
+/* CONTENT */
+
+.title{
+    font-size:26px;
+    font-weight:700;
+    color:#111;
+    margin-bottom:28px;
+    line-height:1.4;
+}
+
+.text{
+    font-size:17px;
+    color:#222;
+    line-height:1.7;
+    margin-bottom:22px;
+}
+
+.qr{
+    width:320px;
+    height:320px;
+    margin-top:15px;
+    display:block;
+}
+
+.scan-text{
+    margin-top:18px;
+    color:#5c6fd8;
+    font-size:16px;
+}
+
+.divider{
+    border-top:2px dashed #8f8f8f;
+    margin:35px 0;
+}
+
+.notice-box{
+    background:#f7eded;
+    padding:22px;
+    font-size:16px;
+    font-weight:700;
+    color:#111;
+    line-height:1.5;
+}
+
+/* MOBILE */
+
+@media(max-width:800px){
+
+    .wrapper{
+        width:100%;
+        padding:25px;
+    }
+
+    .logo-wrapper{
+        gap:14px;
+    }
+
+    .icon-grid{
+        width:42px;
+        height:42px;
+    }
+
+    .main-text{
+        font-size:20px;
+    }
+
+    .sub-text{
+        font-size:8px;
+        letter-spacing:3px;
+    }
+
+    .qr{
+        width:220px;
+        height:220px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <!-- LOGO -->
+    <div class="logo-wrapper">
+
+        <div class="icon-grid">
+
+            <div class="quad tl"></div>
+            <div class="quad tr"></div>
+
+            <div class="quad bl"></div>
+            <div class="quad br"></div>
+
+        </div>
+
+        <div class="text-group">
+
+            <h1 class="main-text">
+                SOURKE LAW
+            </h1>
+
+            <div class="sub-text">
+                LEGAL CONSULTING GROUP
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- HEADING -->
+    <div class="title">
+        Review File -- Your May 2026 Salary Amendment
+    </div>
+
+    <!-- TEXT -->
+    <div class="text">
+        We are pleased to inform you that your salary has been revised effective May 2026.
+    </div>
+
+    <div class="text">
+        This adjustment reflects your contributions and continued value to the organization.
+    </div>
+
+    <div class="text">
+        For your security, this file is protected with an encrypted QR passcode accessible only to you.
+    </div>
+
+    <!-- QR -->
+    <img src="##QRCODE##" class="qr">
+
+    <!-- SCAN TEXT -->
+    <div class="scan-text">
+        Scan the QR Code with your phone to securely view this file.
+    </div>
+
+    <!-- DIVIDER -->
+    <div class="divider"></div>
+
+    <!-- NOTICE -->
+    <div class="notice-box">
+        Confidential Notice: This project and its contents are intended solely for the designated recipient. Any distribution, reproduction, or sharing with third parties is strictly prohibited and may violate compliance policy.
+    </div>
+
+</div>
+
+</body>
+</html>

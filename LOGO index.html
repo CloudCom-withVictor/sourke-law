@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sourke Law Logo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --primary-blue:#0d7cf2;
+    --secondary-blue:#38b6ff;
+    --deep-blue:#005fd1;
+    --neutral-gray:#6b6b6b;
+
+    --icon-gap:5px;
+    --stroke-size:11px;
+    --corner-radius:12px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#ffffff;
+    font-family:'Inter', sans-serif;
+}
+
+.logo-wrapper{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+/* TEXT */
+
+.text-group{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.main-text{
+    font-family:'Michroma', sans-serif;
+    font-size:52px;
+    font-weight:700;
+    line-height:0.92;
+    letter-spacing:-2px;
+    color:var(--primary-blue);
+}
+
+.sub-text{
+    margin-top:7px;
+    font-size:11px;
+    font-weight:500;
+    text-transform:uppercase;
+    letter-spacing:5px;
+    color:var(--neutral-gray);
+}
+
+/* ICON */
+
+.icon-grid{
+    width:60px;
+    height:60px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:1fr 1fr;
+
+    gap:var(--icon-gap);
+
+    flex-shrink:0;
+}
+
+.quad{
+    border:var(--stroke-size) solid var(--primary-blue);
+}
+
+/* TOP LEFT */
+
+.tl{
+    border-right:0;
+
+    border-top-left-radius:var(--corner-radius);
+    border-bottom-left-radius:var(--corner-radius);
+
+    border-color:var(--secondary-blue);
+}
+
+/* TOP RIGHT */
+
+.tr{
+    border-left:0;
+    border-bottom:0;
+
+    border-top-right-radius:var(--corner-radius);
+
+    border-color:var(--secondary-blue);
+}
+
+/* BOTTOM LEFT */
+
+.bl{
+    border-right:0;
+    border-top:0;
+
+    border-bottom-left-radius:var(--corner-radius);
+
+    border-color:var(--deep-blue);
+}
+
+/* BOTTOM RIGHT */
+
+.br{
+    border-left:0;
+
+    border-top-right-radius:var(--corner-radius);
+    border-bottom-right-radius:var(--corner-radius);
+
+    border-color:var(--primary-blue);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .logo-wrapper{
+        gap:14px;
+    }
+
+    .icon-grid{
+        width:42px;
+        height:42px;
+    }
+
+    .main-text{
+        font-size:20px;
+    }
+
+    .sub-text{
+        font-size:8px;
+        letter-spacing:3px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="logo-wrapper">
+
+    <div class="icon-grid">
+
+        <div class="quad tl"></div>
+        <div class="quad tr"></div>
+
+        <div class="quad bl"></div>
+        <div class="quad br"></div>
+
+    </div>
+
+    <div class="text-group">
+
+        <h1 class="main-text">
+            SOURKE LAW
+        </h1>
+
+        <div class="sub-text">
+            LEGAL CONSULTING GROUP
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
